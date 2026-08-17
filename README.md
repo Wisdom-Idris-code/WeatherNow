@@ -16,3 +16,6 @@ Create a `.env` in the project root with the OpenWeather key (do NOT commit it):
 ```text
 VITE_OPENWEATHER_API_KEY=your_api_key_here
 ```
+
+## Overview
+![WeatherNow](WeatherNow-Overview.png)
